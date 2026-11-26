@@ -1,0 +1,31 @@
+# Terraform: estado y variables pueden contener secretos
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+crash.log
+.terraform.lock.hcl.bak
+
+# Secretos y credenciales
+.env
+*.pem
+*.key
+id_rsa*
+*.pfx
+kubeconfig*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Ansible
+*.retry
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
