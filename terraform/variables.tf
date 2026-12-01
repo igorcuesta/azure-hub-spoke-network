@@ -8,7 +8,7 @@ variable "subscription_id" {
 variable "location" {
   description = "Región de Azure donde se crea todo"
   type        = string
-  default     = "westeurope"
+  default     = "spaincentral"
 }
 
 variable "project" {
